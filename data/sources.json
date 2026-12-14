@@ -1,0 +1,37 @@
+{
+  "_comment": "Docs and feeds the pages read. Docs must be shared 'Anyone with the link can view'; only the listed sections are read. The bot saves its feed to data/bot.json in this repo.",
+  "sources": [
+    {
+      "name": "eq",
+      "label": "Elders Quorum newsletter",
+      "docId": "",
+      "enabled": false,
+      "sections": [
+        "UPCOMING ACTIVITIES",
+        "FURTHER INTO THE FUTURE",
+        "FROM THE ALLIANCE STAKE"
+      ]
+    },
+    {
+      "name": "rs",
+      "label": "Relief Society newsletter",
+      "docId": "1f80nlvy02B6FhMlA7YFJcdugtMmkVx8FcrR5y4Or0Bo",
+      "enabled": true,
+      "sections": [
+        "UPCOMING ACTIVITIES",
+        "FURTHER INTO THE FUTURE",
+        "FROM THE ALLIANCE STAKE"
+      ]
+    },
+    {
+      "name": "bot",
+      "type": "bot",
+      "label": "Ward activity bot (argylewardactivities@gmail.com)",
+      "enabled": true,
+      "file": "data/bot.json"
+    }
+  ],
+  "hide": [
+    "Spanish Sacrament Meeting"
+  ]
+}

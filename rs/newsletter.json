@@ -1,0 +1,178 @@
+{
+  "generated": "2026-12-14",
+  "source": "https://docs.google.com/document/d/1f80nlvy02B6FhMlA7YFJcdugtMmkVx8FcrR5y4Or0Bo",
+  "sisters": [],
+  "lessonSessions": [
+    {
+      "date": "2026-12-13",
+      "teacher": "Kami Orr",
+      "title": "The Gift of Testimony",
+      "speaker": "Gerald Causse"
+    },
+    {
+      "date": "2026-12-20",
+      "teacher": "",
+      "title": "Sacrament Meeting Only, no second hour",
+      "speaker": ""
+    },
+    {
+      "date": "2026-12-27",
+      "teacher": "Linda Williams",
+      "title": "Love Like Jesus",
+      "speaker": "Ronald A. Rasband"
+    }
+  ],
+  "lessonLinks": [
+    {
+      "id": "doc-lesson-2026-12-13",
+      "date": "2026-12-13",
+      "title": "The Gift of Testimony",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10/14causse?lang=eng"
+    },
+    {
+      "id": "doc-lesson-2026-12-27",
+      "date": "2026-12-27",
+      "title": "Love Like Jesus",
+      "url": "https://www.churchofjesuschrist.org/study/general-conference/2026/10/210rasband?lang=eng"
+    }
+  ],
+  "activities": [
+    {
+      "id": "doc-2026-12-10-light-the-world-giving-machine-in-grapevine",
+      "title": "Light the World Giving Machine in Grapevine",
+      "kind": "one-time",
+      "gatheringDate": "2026-12-10",
+      "schedule": "December 10–January 1, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "see flyer below",
+      "endDate": "2027-01-01"
+    },
+    {
+      "id": "doc-2026-12-17-ward-community-christmas-event",
+      "title": "Ward/Community Christmas Event",
+      "kind": "one-time",
+      "gatheringDate": "2026-12-17",
+      "schedule": "Thursday, December 17, 2026",
+      "time": "6 PM",
+      "location": "See details",
+      "description": "@ 6 PM at Pepper Creek Ranch"
+    },
+    {
+      "id": "doc-2026-12-20-christmas-program-no-second-hour",
+      "title": "Christmas program, NO second hour",
+      "kind": "one-time",
+      "gatheringDate": "2026-12-20",
+      "schedule": "Sunday, December 20, 2026",
+      "time": "See details",
+      "location": "See details",
+      "description": "Christmas program, NO second hour"
+    },
+    {
+      "id": "doc-2026-12-28-interfaith-choir-concert-7-8-pm-at-the-grapevine-",
+      "title": "Interfaith Choir Concert 7-8 pm at the Grapevine giving machine",
+      "kind": "one-time",
+      "gatheringDate": "2026-12-28",
+      "schedule": "Monday, December 28, 2026",
+      "time": "7-8 pm",
+      "location": "See details",
+      "description": "see flyer"
+    },
+    {
+      "id": "doc-2027-01-16-mlk-day-of-service",
+      "title": "MLK day of service",
+      "kind": "service",
+      "gatheringDate": "2027-01-16",
+      "schedule": "Saturday, January 16, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "This will be a stake service project, sign-ups coming soon in two-hour shifts throughout the day. - see flyer for more details",
+      "icon": "♡",
+      "why": "MLK day of service",
+      "serviceInstructions": "This will be a stake service project, sign-ups coming soon in two-hour shifts throughout the day. - see flyer for more details"
+    },
+    {
+      "id": "doc-2027-01-30-blood-drive-at-alliance-stake-center",
+      "title": "Blood drive at Alliance Stake Center",
+      "kind": "one-time",
+      "gatheringDate": "2027-01-30",
+      "schedule": "Saturday, January 30, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "See flyer for more details"
+    },
+    {
+      "id": "doc-2027-01-31-5th-sunday-lesson",
+      "title": "5th Sunday lesson",
+      "kind": "one-time",
+      "gatheringDate": "2027-01-31",
+      "schedule": "Sunday, January 31, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "TBD"
+    },
+    {
+      "id": "doc-2027-02-06-alliance-stake-conference",
+      "title": "Alliance Stake Conference",
+      "kind": "one-time",
+      "gatheringDate": "2027-02-06",
+      "schedule": "February 6–7, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "Alliance Stake Conference",
+      "endDate": "2027-02-07"
+    },
+    {
+      "id": "doc-2027-02-07-worldwide-devotional-for-young-adults",
+      "title": "Worldwide Devotional for Young Adults",
+      "kind": "one-time",
+      "gatheringDate": "2027-02-07",
+      "schedule": "Sunday, February 7, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "this is a broadcast, for singles and marrieds ages 18-35; info coming soon"
+    },
+    {
+      "id": "doc-2027-02-27-save-the-date-for-alliance-stake-rs-devotional",
+      "title": "Save the date for Alliance Stake RS Devotional",
+      "kind": "one-time",
+      "gatheringDate": "2027-02-27",
+      "schedule": "Saturday, February 27, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "see flyer for details"
+    },
+    {
+      "id": "doc-2027-03-06-worldwide-rs-broadcast",
+      "title": "Worldwide RS Broadcast",
+      "kind": "one-time",
+      "gatheringDate": "2027-03-06",
+      "schedule": "Saturday, March 6, 2027",
+      "time": "See details",
+      "location": "See details",
+      "description": "Worldwide RS Broadcast"
+    }
+  ],
+  "communityResources": [
+    {
+      "id": "doc-res-let-s-light-the-world-every-day-this-month",
+      "title": "Let’s light the world every day this month",
+      "description": "LighttheWorld.org offers ideas, and new video messages of peace on earth, peace online, and goodwill toward others. You’ll also find past videos from 10 years of lighting the world! Check out additional music, concerts, and other resources at Christmas.ChurchofJesusChrist.org."
+    },
+    {
+      "id": "doc-res-give-the-gift-of-service",
+      "title": "Give the gift of service",
+      "description": "Just Serve donation options - see flyer"
+    },
+    {
+      "id": "doc-res-addiction-recovery-program",
+      "title": "Addiction Recovery Program",
+      "description": "Sundays at 8pm, in person at the Stake Center or Zoom link available. If you know someone you think might be interested, reach out to the Stake RS for more info."
+    },
+    {
+      "id": "doc-res-zinnia-group-for-sisters-ages-50",
+      "title": "Zinnia Group for sisters ages 50+",
+      "description": "to join the group, see flyer below"
+    }
+  ]
+}

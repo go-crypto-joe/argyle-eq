@@ -1,0 +1,217 @@
+{
+  "_comment": "Elders Quorum content edited by hand until the EQ newsletter doc exists. Replace anything in [brackets]. Dates are YYYY-MM-DD; birthdays are MM-DD (no years or ages). Ministering url: the form or page where brothers record ministering. Cleaning: one entry per Saturday with last names only (initials when two families share a name); weeks drop off the page after their date.",
+  "title": "Argyle Elders Quorum",
+  "tagline": "Show up · Lift where you stand.",
+  "activities": [
+    {
+      "title": "[EQ activity]",
+      "date": "2027-01-09",
+      "details": "[Time and place]"
+    }
+  ],
+  "lessons": [
+    {
+      "date": "2026-12-20",
+      "teacher": "",
+      "title": "No class because of Christmas",
+      "speaker": "",
+      "url": ""
+    },
+    {
+      "date": "2026-12-27",
+      "teacher": "Jacob Nishida",
+      "title": "Love Like Jesus",
+      "speaker": "Ronald A. Rasband",
+      "url": ""
+    },
+    {
+      "date": "2027-01-03",
+      "teacher": "Sam Friend",
+      "title": "God Is at Your Side",
+      "speaker": "Andrea Muñoz Spannaus",
+      "url": ""
+    },
+    {
+      "date": "2027-01-10",
+      "teacher": "",
+      "title": "You Are Good Enough to Teach",
+      "speaker": "Gabriel W. Reid",
+      "url": ""
+    },
+    {
+      "date": "2027-01-17",
+      "teacher": "Sam Friend",
+      "title": "“How Long Will It Be Ere They Believe Me?”",
+      "speaker": "Dale G. Renlund",
+      "url": ""
+    },
+    {
+      "date": "2027-01-24",
+      "teacher": "Robin Hiatt",
+      "title": "The Sculpting of Our Souls",
+      "speaker": "Tamara W. Runia",
+      "url": ""
+    },
+    {
+      "date": "2027-01-31",
+      "teacher": "",
+      "title": "5th Sunday special presentation",
+      "speaker": "",
+      "url": ""
+    },
+    {
+      "date": "2027-02-07",
+      "teacher": "",
+      "title": "Stake conference",
+      "speaker": "",
+      "url": ""
+    },
+    {
+      "date": "2027-02-14",
+      "teacher": "",
+      "title": "Christ-Centered Unity",
+      "speaker": "Dieter F. Uchtdorf",
+      "url": ""
+    },
+    {
+      "date": "2027-02-21",
+      "teacher": "Sam Friend",
+      "title": "Divine Appointment",
+      "speaker": "Timothy Farnes",
+      "url": ""
+    },
+    {
+      "date": "2027-02-28",
+      "teacher": "Mike Stosich",
+      "title": "Teach Truth with Love",
+      "speaker": "Clark G. Gilbert",
+      "url": ""
+    },
+    {
+      "date": "2027-03-07",
+      "teacher": "Sam Friend",
+      "title": "A Higher and Holier Fast",
+      "speaker": "Ulisses Soares",
+      "url": ""
+    },
+    {
+      "date": "2027-03-14",
+      "teacher": "",
+      "title": "Jesus Lives to Lift",
+      "speaker": "Patrick Kearon",
+      "url": ""
+    },
+    {
+      "date": "2027-03-21",
+      "teacher": "Joe Ferrarini",
+      "title": "Integrity and Virtue Lead to Happiness",
+      "speaker": "Quentin L. Cook",
+      "url": ""
+    },
+    {
+      "date": "2027-03-28",
+      "teacher": "",
+      "title": "Easter",
+      "speaker": "",
+      "url": ""
+    }
+  ],
+  "links": [
+    {
+      "title": "Argyle Relief Society",
+      "detail": "Their activities, groups and newsletter",
+      "url": "rs/"
+    },
+    {
+      "title": "President Ferrarini’s message",
+      "detail": "From the ward website",
+      "url": "https://www.argyleward.org/blank-8"
+    },
+    {
+      "title": "Relief Society & Elders Quorum lessons",
+      "detail": "Lesson collection on the Church website",
+      "url": "https://www.churchofjesuschrist.org/media/collection/relief-society-and-elders-quorum-lessons"
+    },
+    {
+      "title": "About elders quorum",
+      "detail": "What the quorum is and does",
+      "url": "https://www.churchofjesuschrist.org/comeuntochrist/belong/a-place-for-everyone/elders-quorum"
+    },
+    {
+      "title": "[Elders Quorum GroupMe]",
+      "detail": "[Join link]",
+      "url": ""
+    },
+    {
+      "title": "Bishop Orr",
+      "detail": "Appointments through the executive secretary: argylewardexecutivesecretary@gmail.com",
+      "url": "mailto:argylewardexecutivesecretary@gmail.com"
+    },
+    {
+      "title": "JustServe",
+      "detail": "Ongoing service opportunities in the community",
+      "url": "https://www.justserve.org/"
+    }
+  ],
+  "ministering": {
+    "url": "",
+    "detail": "Had a visit, call or text with someone you minister to? Record it here so the presidency can follow up."
+  },
+  "cleaning": {
+    "detail": "Each Saturday one group of families cleans the Highland Village building.",
+    "assignments": [
+      {
+        "date": "2026-11-21",
+        "group": 1,
+        "families": []
+      },
+      {
+        "date": "2026-11-28",
+        "group": 2,
+        "families": []
+      },
+      {
+        "date": "2026-12-05",
+        "group": 3,
+        "families": []
+      },
+      {
+        "date": "2026-12-12",
+        "group": 4,
+        "families": []
+      },
+      {
+        "date": "2026-12-19",
+        "group": 5,
+        "families": []
+      },
+      {
+        "date": "2026-12-26",
+        "group": 6,
+        "families": []
+      }
+    ]
+  },
+  "presidency": [
+    {
+      "name": "Joe Ferrarini",
+      "role": "President"
+    },
+    {
+      "name": "Robin Hiatt",
+      "role": "First Counselor"
+    },
+    {
+      "name": "EJ Caffaro",
+      "role": "Second Counselor"
+    },
+    {
+      "name": "Mike Stosich",
+      "role": "Secretary"
+    },
+    {
+      "name": "Jon Lysy",
+      "role": "Assistant Secretary"
+    }
+  ]
+}

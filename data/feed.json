@@ -1,0 +1,143 @@
+{
+  "generated": "2026-12-14",
+  "errors": [],
+  "items": [
+    {
+      "source": "rs",
+      "section": "Upcoming Activities",
+      "date": "2026-12-10",
+      "endDate": "2027-01-01",
+      "title": "Light the World Giving Machine in Grapevine",
+      "details": "see flyer below",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Upcoming Activities",
+      "date": "2026-12-17",
+      "title": "Ward/Community Christmas Event",
+      "details": "@ 6 PM at Pepper Creek Ranch",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Upcoming Activities",
+      "date": "2026-12-20",
+      "title": "Christmas program, NO second hour",
+      "details": "",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Upcoming Activities",
+      "date": "2026-12-28",
+      "title": "Interfaith Choir Concert 7-8 pm at the Grapevine giving machine",
+      "details": "see flyer",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Further Into The Future",
+      "date": "2027-01-16",
+      "title": "MLK day of service",
+      "details": "This will be a stake service project, sign-ups coming soon in two-hour shifts throughout the day. - see flyer for more details",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Further Into The Future",
+      "date": "2027-01-30",
+      "title": "Blood drive at Alliance Stake Center",
+      "details": "See flyer for more details",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Further Into The Future",
+      "date": "2027-01-31",
+      "title": "5th Sunday lesson",
+      "details": "TBD",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Further Into The Future",
+      "date": "2027-02-06",
+      "endDate": "2027-02-07",
+      "title": "Alliance Stake Conference",
+      "details": "",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Further Into The Future",
+      "date": "2027-02-07",
+      "title": "Worldwide Devotional for Young Adults",
+      "details": "this is a broadcast, for singles and marrieds ages 18-35; info coming soon",
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Further Into The Future",
+      "date": "2027-02-27",
+      "title": "Save the date for Alliance Stake RS Devotional",
+      "details": "see flyer for details",
+      "rsOnly": true,
+      "group": "rs"
+    },
+    {
+      "source": "rs",
+      "section": "Further Into The Future",
+      "date": "2027-03-06",
+      "title": "Worldwide RS Broadcast",
+      "details": "",
+      "rsOnly": true,
+      "group": "rs"
+    },
+    {
+      "source": "rs",
+      "section": "Upcoming Activities",
+      "title": "Let’s light the world every day this month",
+      "details": "LighttheWorld.org offers ideas, and new video messages of peace on earth, peace online, and goodwill toward others. You’ll also find past videos from 10 years of lighting the world! Check out additional music, concerts, and other resources at Christmas.ChurchofJesusChrist.org.",
+      "ongoing": true,
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "Upcoming Activities",
+      "title": "Give the gift of service",
+      "details": "Just Serve donation options - see flyer",
+      "ongoing": true,
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "From The Alliance Stake",
+      "title": "Addiction Recovery Program",
+      "details": "Sundays at 8pm, in person at the Stake Center or Zoom link available. If you know someone you think might be interested, reach out to the Stake RS for more info.",
+      "ongoing": true,
+      "rsOnly": false,
+      "group": "ward"
+    },
+    {
+      "source": "rs",
+      "section": "From The Alliance Stake",
+      "title": "Zinnia Group for sisters ages 50+",
+      "details": "to join the group, see flyer below",
+      "ongoing": true,
+      "rsOnly": true,
+      "group": "rs"
+    }
+  ]
+}

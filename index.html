@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Let’s get to work • Argyle Elders Quorum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b3138;--muted:#5f6670;--bg:#f2efe9;--paper:#fbfaf7;--line:#e3dfd6;--navy:#34506a;--slate:#8ea2b2;--olive:#98a27f;--rust:#c2917a;--stone:#b4ac9a;--steel:#9aa7b0;--clay-bg:#efe2da;--sage-bg:#e3e8dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif}
+a{color:var(--navy)}
+h1,h2,h3{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;margin:0}
+
+header{display:flex;flex-wrap:wrap;background:#f7f6f2;border-bottom:1px solid var(--line)}
+.hero-text{flex:1 1 360px;padding:40px 56px;display:flex;flex-direction:column;justify-content:center}
+.hero-text h1{font-size:clamp(40px,5vw,64px);line-height:1.05;color:#2b3138}
+.hero-text p{margin:10px 0 0;font-size:14px;letter-spacing:.12em;color:var(--navy)}
+.hero-img{flex:1.6 1 520px;height:380px;object-fit:cover;object-position:center 35%;display:block;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 18%);mask-image:linear-gradient(to right,transparent 0,#000 18%)}
+
+.page{max-width:1760px;margin:0 auto;padding:40px clamp(16px,4vw,88px) 56px;display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start}
+aside{flex:0 1 312px;display:flex;flex-direction:column;gap:20px}
+main{flex:999 1 600px;display:flex;flex-direction:column;gap:24px}
+
+.side{border-radius:14px;padding:22px 22px 18px}
+.side h2{font-size:30px;line-height:1.1;letter-spacing:-.01em}
+.side .sub{margin:6px 0 10px;font-size:13px;color:var(--muted)}
+.bday{background:var(--paper);border:2px solid var(--slate)}
+.bday h2{color:var(--navy)}
+.upcoming{background:var(--clay-bg);border-top:6px solid var(--rust)}
+.upcoming h2{color:#7a4a35;padding-bottom:14px;border-bottom:1px solid #dcc8bd}
+.lesson{background:var(--sage-bg);border-top:6px solid var(--olive)}
+.info{background:var(--paper);border:1px solid var(--line)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{padding:12px 0;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.rows li+li{border-top:1px solid rgba(0,0,0,.06)}
+.rows strong{display:block;color:var(--ink);font-size:15px;font-weight:600}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:2px;background:#fff;color:var(--navy)}
+
+.tagline{margin:0;font-size:15px;letter-spacing:.2em;color:var(--navy);font-weight:500}
+.tagline span{margin:0 14px;color:var(--rust)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.band{min-height:120px;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.band h3{font-size:clamp(28px,2.4vw,36px);line-height:1.05;color:#23282e}
+.band svg{flex:none;width:64px;height:64px;stroke:#2b3138;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+.body{padding:20px 24px 4px;font-size:15px;color:#3d434a;flex-grow:1}
+.body p{margin:0 0 8px}
+.meta{display:flex;gap:8px;align-items:baseline}
+.meta i{font-style:normal;color:var(--muted);font-size:13px;width:14px;flex:none}
+.foot{margin:12px 24px 0;padding:16px 0 18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:14px}
+.foot a{text-decoration:none;color:var(--ink)}
+.foot a:hover{color:var(--navy);text-decoration:underline}
+.soon{color:var(--muted)}
+.talents .body{padding-bottom:12px}
+#tal-q{width:100%;min-height:48px;margin:6px 0 10px;padding:0 14px;font:16px "DM Sans",system-ui,sans-serif;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+#tal-q:focus{outline:2px solid var(--navy);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.chips button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font:13px "DM Sans",system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.chips button:hover{background:var(--slate)}
+.skill{display:inline-block;margin:4px 4px 0 0;padding:1px 8px;border-radius:999px;background:var(--slate);color:var(--navy);font-size:12px;font-weight:600}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.by{display:block;font-size:13px}
+.teacher{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:13px}
+.mini{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none}
+.person{display:flex;gap:12px;align-items:center}
+.avatar{flex:none;width:48px;height:48px;border-radius:50%;object-fit:cover;background:var(--slate);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:600}
+.week{padding:10px 0;border-top:1px solid var(--line)}
+.week-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.week-head strong{font-size:15px}
+.tag{background:var(--clay-bg);color:#7a4a35}
+.muted-tag{font-size:11px;color:var(--muted)}
+.families{margin:4px 0 0;font-size:14px;line-height:1.6;color:#3d434a}
+.signoff{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font-size:14px;color:var(--muted);padding-top:8px}
+.signoff b{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:18px;color:var(--navy)}
+.switch{display:inline-flex;margin-top:20px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--paper);align-self:flex-start}
+.switch a,.switch span{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none}
+.switch a{color:var(--ink)}.switch a:hover{background:var(--clay-bg)}
+.switch span{background:var(--navy);color:#fff}
+@media (max-width:640px){.hero-text{padding:28px 20px}.hero-img{height:200px;-webkit-mask-image:none;mask-image:none}aside{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hero-text">
+    <h1>Let’s get to work</h1>
+    <p id="org-name">Argyle Elders Quorum</p>
+    <nav class="switch" aria-label="Switch page">
+      <a href="rs/">Relief Society</a>
+      <span aria-current="page">Elders Quorum</span>
+    </nav>
+  </div>
+  <img class="hero-img" src="header.jpg" alt="Men laughing together at a picnic table during a park barbecue, with a cornhole game behind them">
+</header>
+
+<div class="page">
+  <aside>
+    <section class="side upcoming" aria-labelledby="up-h">
+      <h2 id="up-h">Upcoming Activities</h2>
+      <ul class="rows" id="upcoming"><li>Loading…</li></ul>
+      <p class="sub" id="source-note" style="margin:8px 0 0"></p>
+    </section>
+    <section class="side lesson" aria-labelledby="lesson-h">
+      <h2 id="lesson-h">Weekly lesson</h2>
+      <ul class="rows" id="lessons"></ul>
+    </section>
+    <section class="side info" aria-labelledby="pres-h">
+      <h2 id="pres-h" style="font-size:26px">Quorum leadership</h2>
+      <ul class="rows" id="presidency"></ul>
+    </section>
+    <section class="side info" aria-labelledby="info-h">
+      <h2 id="info-h" style="font-size:26px">Additional info</h2>
+      <ul class="rows" id="links"></ul>
+    </section>
+  </aside>
+
+  <main>
+    <p class="tagline">SHOW UP <span>•</span> LIFT WHERE YOU STAND.</p>
+    <div class="grid" id="cards"></div>
+    <div class="signoff"><b>✳ Argyle Elders Quorum</b><span>Ward and stake items come from the Relief Society newsletter and refresh daily.</span></div>
+  </main>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const day = iso => new Date(iso + 'T12:00:00');
+const fmt = (iso, o) => day(iso).toLocaleDateString('en-US', o);
+const today = new Date(); today.setHours(0, 0, 0, 0);
+
+const ICONS = {
+  home: '<path d="M8 30 32 10l24 20"/><path d="M14 26v26h36V26"/><path d="M27 52V38h10v14"/>',
+  broom: '<path d="M44 8 30 34"/><path d="M22 32l14 7-6 15c-6 1-14-3-17-8z"/><path d="M18 46l-4 7M24 49l-3 7M30 51l-1 6"/>',
+  calendar: '<rect x="10" y="14" width="44" height="40" rx="4"/><path d="M10 24h44M22 8v10M42 8v10"/><path d="M20 34h6M30 34h6M40 34h6M20 44h6M30 44h6"/>',
+  pin: '<path d="M32 56s-16-16-16-28a16 16 0 0 1 32 0c0 12-16 28-16 28z"/><circle cx="32" cy="28" r="6"/>',
+  hands: '<path d="M10 36l10-10 8 4 8-6 18 12"/><path d="M28 30l10 10M24 38l8 8M20 44l6 6"/><path d="M54 36l-8 10"/>'
+};
+const icon = k => `<svg viewBox="0 0 64 64" aria-hidden="true">${ICONS[k]}</svg>`;
+
+function card({title, color, ic, lines = [], text = '', html = '', link, linkText = 'View details'}) {
+  const meta = lines.map(([i, t]) => `<div class="meta"><i>${i}</i><span>${esc(t)}</span></div>`).join('');
+  const foot = link === undefined ? '' : link
+    ? `<div class="foot"><a href="${esc(link)}">${esc(linkText)}</a><span aria-hidden="true">↗</span></div>`
+    : `<div class="foot soon">${esc(linkText)} · link coming soon</div>`;
+  return `<article class="card"><div class="band" style="background:${color}"><h3>${esc(title)}</h3>${icon(ic)}</div>
+    <div class="body">${text ? `<p>${esc(text)}</p>` : ''}${meta}${html}</div>${foot}</article>`;
+}
+
+async function load(path) {
+  try { const r = await fetch(path, {cache: 'no-cache'}); return r.ok ? r.json() : null; } catch { return null; }
+}
+
+(async () => {
+  const [feed, eq] = await Promise.all([load('data/feed.json'), load('data/eq.json')]);
+  if (eq?.title) $('#org-name').textContent = eq.title;
+
+
+  // Upcoming: EQ items plus ward/stake items from the RS newsletter
+  const items = (feed?.items || []).filter(i => !i.rsOnly);
+  const eqActs = (eq?.activities || []).map(a => ({...a, source: 'eq'}));
+  const current = e => day(e.endDate || e.date) >= today;
+  const dated = [...eqActs, ...items.filter(i => i.date)].filter(current).sort((a, b) => a.date.localeCompare(b.date));
+  $('#upcoming').innerHTML = dated.length ? dated.map(e => {
+    const range = e.endDate ? '–' + fmt(e.endDate, {month: 'short', day: 'numeric'}) : '';
+    const tag = (e.source === 'eq' || e.group === 'eq') ? '<span class="tag">EQ</span>' : '';
+    return `<li><strong>${esc(e.title)}${tag}</strong>${esc(fmt(e.date, {month: 'short', day: 'numeric'}) + range)}${e.details ? ' · ' + esc(e.details) : ''}</li>`;
+  }).join('') : '<li>Nothing on the calendar yet.</li>';
+  $('#source-note').textContent = feed ? `Ward & stake items refreshed ${fmt(feed.generated, {month: 'long', day: 'numeric'})}` : '';
+
+  // Weekly lesson
+  const lessons = (eq?.lessons || []).filter(l => day(l.date) >= today).slice(0, 3);
+  $('#lessons').innerHTML = lessons.length ? lessons.map(l => {
+    const t = l.url ? `<a href="${esc(l.url)}">${esc(l.title)}</a>` : esc(l.title);
+    const by = l.speaker ? `<span class="by">by ${esc(l.speaker)}</span>` : '';
+    const who = l.teacher ? `<span class="teacher"><span>Taught by ${esc(l.teacher)}</span></span>` : '';
+    return `<li><strong>${esc(fmt(l.date, {weekday: 'long', month: 'long', day: 'numeric'}))}</strong>${t}${by}${who}</li>`;
+  }).join('') : '<li>Lesson details coming soon.</li>';
+
+  // Presidency
+  $('#presidency').innerHTML = (eq?.presidency || []).map(m => {
+    const initials = m.name.split(' ').map(w => w[0]).join('').slice(0, 2);
+    return `<li class="person"><span class="avatar" aria-hidden="true">${esc(initials)}</span><div><strong>${esc(m.name)}</strong>${esc(m.role)}</div></li>`;
+  }).join('');
+
+  // Additional info
+  $('#links').innerHTML = (eq?.links || []).map(l => {
+    const n = l.url ? `<a href="${esc(l.url)}">${esc(l.title)}${l.url.startsWith('mailto:') ? '' : ' ↗'}</a>` : esc(l.title);
+    return `<li><strong>${n}</strong>${esc(l.detail)}</li>`;
+  }).join('');
+
+  // Main cards
+  const cards = [];
+  const min = eq?.ministering || {};
+  cards.push(card({title: 'Ministering', color: 'var(--slate)', ic: 'home', text: min.detail, link: min.url || '', linkText: 'Record ministering here'}));
+
+  const clean = eq?.cleaning || {};
+  // Weeks drop off once their Saturday has passed.
+  const weeks = (clean.assignments || []).filter(a => day(a.date) >= today).slice(0, 2);
+  const weekHTML = weeks.map((w, i) => `<div class="week">
+      <div class="week-head"><strong>${esc(fmt(w.date, {weekday: 'long', month: 'long', day: 'numeric'}))}</strong>${i === 0 ? '<span class="tag">This week</span>' : '<span class="muted-tag">Next</span>'}</div>
+</div>`).join('');
+  cards.push(card({
+    title: 'Building Cleaning', color: 'var(--rust)', ic: 'broom', text: clean.detail,
+    html: (weekHTML || '') + '<p class="families">Families for each week are listed in the ward email.</p>'
+  }));
+
+  eqActs.filter(current).forEach(a => cards.push(card({
+    title: a.title, color: 'var(--olive)', ic: 'calendar',
+    lines: [['◷', fmt(a.date, {weekday: 'long', month: 'long', day: 'numeric'})], ['⌖', a.details || 'Time to be decided']]
+  })));
+
+  const ongoingColors = ['var(--stone)', 'var(--steel)', 'var(--olive)', 'var(--slate)'];
+  items.filter(i => i.ongoing).forEach((i, n) => cards.push(card({
+    title: i.title, color: ongoingColors[n % ongoingColors.length], ic: /service|serve/i.test(i.title) ? 'hands' : 'pin', text: i.details
+  })));
+
+  $('#cards').innerHTML = cards.join('');
+
+})();
+}
+</script>
+</body>
+</html>
